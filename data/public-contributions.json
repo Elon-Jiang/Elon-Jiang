@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "username": "Elon-Jiang",
-  "updated_at": "2026-11-30T11:42:25+00:00",
+  "updated_at": "2026-12-01T19:25:37+00:00",
   "source": "GitHub REST API: public PRs authored by this user in repositories owned by others",
   "profile": {
     "login": "Elon-Jiang",
     "name": "Elon-Jiang",
     "avatar_url": "https://avatars.githubusercontent.com/u/191222665?v=4",
-    "followers": 3,
+    "followers": 2,
     "following": 1,
     "bio": null
   },
@@ -359,7 +359,7 @@
       "repository": "a2aproject/a2a-python",
       "title": "fix(server): commit terminal state after event publication",
       "url": "https://github.com/a2aproject/a2a-python/pull/1471",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "created_at": "2026-11-15T15:13:08Z",
       "merged_at": null
@@ -1041,7 +1041,7 @@
       "repository": "genkit-ai/genkit",
       "title": "fix(py): isolate generated output format metadata",
       "url": "https://github.com/genkit-ai/genkit/pull/7000",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "created_at": "2026-11-01T17:23:17Z",
       "merged_at": null
@@ -1052,7 +1052,7 @@
       "repository": "genkit-ai/genkit",
       "title": "fix(py): preserve message metadata when injecting output instructions",
       "url": "https://github.com/genkit-ai/genkit/pull/6999",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "created_at": "2026-11-01T16:25:10Z",
       "merged_at": null
@@ -1140,7 +1140,7 @@
       "repository": "genkit-ai/genkit",
       "title": "fix(py): handle recursive schemas in array and JSONL formats",
       "url": "https://github.com/genkit-ai/genkit/pull/6998",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "created_at": "2026-11-01T10:54:47Z",
       "merged_at": null
@@ -1173,7 +1173,7 @@
       "repository": "genkit-ai/genkit",
       "title": "fix(py): ignore SSE heartbeat comments in agent streams",
       "url": "https://github.com/genkit-ai/genkit/pull/6996",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "created_at": "2026-11-01T07:21:41Z",
       "merged_at": null
@@ -1184,7 +1184,7 @@
       "repository": "genkit-ai/genkit",
       "title": "fix(py): compare session snapshot creation instants chronologically",
       "url": "https://github.com/genkit-ai/genkit/pull/6995",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "created_at": "2026-11-01T07:16:56Z",
       "merged_at": null
@@ -1217,7 +1217,7 @@
       "repository": "genkit-ai/genkit",
       "title": "fix(py): preserve application import errors in run_main",
       "url": "https://github.com/genkit-ai/genkit/pull/6992",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "created_at": "2026-11-01T06:17:01Z",
       "merged_at": null
@@ -1228,7 +1228,7 @@
       "repository": "genkit-ai/genkit",
       "title": "fix(py): preserve nullable chunks in waiting stream readers",
       "url": "https://github.com/genkit-ai/genkit/pull/6991",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "created_at": "2026-11-01T03:25:35Z",
       "merged_at": null
@@ -1579,12 +1579,12 @@
     {
       "full_name": "2FastLabs/agent-squad",
       "url": "https://github.com/2FastLabs/agent-squad",
-      "stars": 7806
+      "stars": 7808
     },
     {
       "full_name": "567-labs/instructor",
       "url": "https://github.com/567-labs/instructor",
-      "stars": 14159
+      "stars": 14161
     },
     {
       "full_name": "ANative-Lab/EvoAgentX",
@@ -1594,72 +1594,72 @@
     {
       "full_name": "AtsushiSakai/PythonRobotics",
       "url": "https://github.com/AtsushiSakai/PythonRobotics",
-      "stars": 31000
+      "stars": 31009
     },
     {
       "full_name": "CopilotKit/CopilotKit",
       "url": "https://github.com/CopilotKit/CopilotKit",
-      "stars": 39062
+      "stars": 39081
     },
     {
       "full_name": "Farama-Foundation/Gymnasium-Robotics",
       "url": "https://github.com/Farama-Foundation/Gymnasium-Robotics",
-      "stars": 1933
+      "stars": 1929
     },
     {
       "full_name": "HKUDS/DeepCode",
       "url": "https://github.com/HKUDS/DeepCode",
-      "stars": 16882
+      "stars": 16888
     },
     {
       "full_name": "HKUDS/LightRAG",
       "url": "https://github.com/HKUDS/LightRAG",
-      "stars": 40956
+      "stars": 40980
     },
     {
       "full_name": "HKUDS/RAG-Anything",
       "url": "https://github.com/HKUDS/RAG-Anything",
-      "stars": 25020
+      "stars": 25269
     },
     {
       "full_name": "MemTensor/MemOS",
       "url": "https://github.com/MemTensor/MemOS",
-      "stars": 12543
+      "stars": 12553
     },
     {
       "full_name": "MemoriLabs/Memori",
       "url": "https://github.com/MemoriLabs/Memori",
-      "stars": 17795
+      "stars": 17859
     },
     {
       "full_name": "MervinPraison/PraisonAI",
       "url": "https://github.com/MervinPraison/PraisonAI",
-      "stars": 9802
+      "stars": 9830
     },
     {
       "full_name": "NVIDIA/Isaac-GR00T",
       "url": "https://github.com/NVIDIA/Isaac-GR00T",
-      "stars": 8428
+      "stars": 8433
     },
     {
       "full_name": "NevaMind-AI/memU",
       "url": "https://github.com/NevaMind-AI/memU",
-      "stars": 14649
+      "stars": 14647
     },
     {
       "full_name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 267148
+      "stars": 267498
     },
     {
       "full_name": "Physical-Intelligence/openpi",
       "url": "https://github.com/Physical-Intelligence/openpi",
-      "stars": 14806
+      "stars": 14815
     },
     {
       "full_name": "Portkey-AI/gateway",
       "url": "https://github.com/Portkey-AI/gateway",
-      "stars": 13467
+      "stars": 13470
     },
     {
       "full_name": "RoboVerseOrg/RoboVerse",
@@ -1669,27 +1669,27 @@
     {
       "full_name": "Tencent/AI-Infra-Guard",
       "url": "https://github.com/Tencent/AI-Infra-Guard",
-      "stars": 7811
+      "stars": 7825
     },
     {
       "full_name": "TencentCloud/Octop",
       "url": "https://github.com/TencentCloud/Octop",
-      "stars": 12674
+      "stars": 12704
     },
     {
       "full_name": "VoltAgent/voltagent",
       "url": "https://github.com/VoltAgent/voltagent",
-      "stars": 11027
+      "stars": 11029
     },
     {
       "full_name": "a2aproject/a2a-python",
       "url": "https://github.com/a2aproject/a2a-python",
-      "stars": 2266
+      "stars": 2269
     },
     {
       "full_name": "agentclientprotocol/python-sdk",
       "url": "https://github.com/agentclientprotocol/python-sdk",
-      "stars": 355
+      "stars": 356
     },
     {
       "full_name": "agentscope-ai/OpenJudge",
@@ -1699,102 +1699,102 @@
     {
       "full_name": "algorithmicsuperintelligence/openevolve",
       "url": "https://github.com/algorithmicsuperintelligence/openevolve",
-      "stars": 7897
+      "stars": 7913
     },
     {
       "full_name": "assafelovic/gpt-researcher",
       "url": "https://github.com/assafelovic/gpt-researcher",
-      "stars": 31001
+      "stars": 31021
     },
     {
       "full_name": "assistant-ui/assistant-ui",
       "url": "https://github.com/assistant-ui/assistant-ui",
-      "stars": 13485
+      "stars": 13498
     },
     {
       "full_name": "ax-llm/ax",
       "url": "https://github.com/ax-llm/ax",
-      "stars": 2998
+      "stars": 2999
     },
     {
       "full_name": "browser-use/browser-use",
       "url": "https://github.com/browser-use/browser-use",
-      "stars": 122389
+      "stars": 122504
     },
     {
       "full_name": "browserbase/stagehand",
       "url": "https://github.com/browserbase/stagehand",
-      "stars": 26193
+      "stars": 26213
     },
     {
       "full_name": "confident-ai/deepeval",
       "url": "https://github.com/confident-ai/deepeval",
-      "stars": 19736
+      "stars": 19812
     },
     {
       "full_name": "deepset-ai/haystack",
       "url": "https://github.com/deepset-ai/haystack",
-      "stars": 27133
+      "stars": 27147
     },
     {
       "full_name": "e2b-dev/E2B",
       "url": "https://github.com/e2b-dev/E2B",
-      "stars": 15073
+      "stars": 15094
     },
     {
       "full_name": "evalstate/fast-agent",
       "url": "https://github.com/evalstate/fast-agent",
-      "stars": 3984
+      "stars": 3983
     },
     {
       "full_name": "genkit-ai/genkit",
       "url": "https://github.com/genkit-ai/genkit",
-      "stars": 6652
+      "stars": 6659
     },
     {
       "full_name": "gepa-ai/gepa",
       "url": "https://github.com/gepa-ai/gepa",
-      "stars": 7643
+      "stars": 7664
     },
     {
       "full_name": "getzep/graphiti",
       "url": "https://github.com/getzep/graphiti",
-      "stars": 33199
+      "stars": 33227
     },
     {
       "full_name": "github/github-mcp-server",
       "url": "https://github.com/github/github-mcp-server",
-      "stars": 34859
+      "stars": 34899
     },
     {
       "full_name": "langchain-ai/deepagents",
       "url": "https://github.com/langchain-ai/deepagents",
-      "stars": 31691
+      "stars": 31726
     },
     {
       "full_name": "langchain-ai/langchainjs",
       "url": "https://github.com/langchain-ai/langchainjs",
-      "stars": 18379
+      "stars": 18380
     },
     {
       "full_name": "langchain-ai/langgraphjs",
       "url": "https://github.com/langchain-ai/langgraphjs",
-      "stars": 3433
+      "stars": 3436
     },
     {
       "full_name": "langfuse/langfuse-python",
       "url": "https://github.com/langfuse/langfuse-python",
-      "stars": 521
+      "stars": 523
     },
     {
       "full_name": "microsoft/agent-lightning",
       "url": "https://github.com/microsoft/agent-lightning",
-      "stars": 19016
+      "stars": 19019
     },
     {
       "full_name": "neuml/txtai",
       "url": "https://github.com/neuml/txtai",
-      "stars": 13752
+      "stars": 13760
     },
     {
       "full_name": "petercorke/robotics-toolbox-python",
@@ -1804,27 +1804,27 @@
     {
       "full_name": "pydantic/pydantic-ai",
       "url": "https://github.com/pydantic/pydantic-ai",
-      "stars": 21465
+      "stars": 21482
     },
     {
       "full_name": "run-llama/llama_index",
       "url": "https://github.com/run-llama/llama_index",
-      "stars": 53084
+      "stars": 53097
     },
     {
       "full_name": "simular-ai/Agent-S",
       "url": "https://github.com/simular-ai/Agent-S",
-      "stars": 13087
+      "stars": 13091
     },
     {
       "full_name": "stanfordnlp/dspy",
       "url": "https://github.com/stanfordnlp/dspy",
-      "stars": 39316
+      "stars": 39332
     },
     {
       "full_name": "vibrantlabsai/ragas",
       "url": "https://github.com/vibrantlabsai/ragas",
-      "stars": 16480
+      "stars": 16493
     }
   ]
 }

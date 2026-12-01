@@ -9,10 +9,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg">
-  <img alt="75 PRs merged · 56 open" src="./assets/contributions-light.svg" width="100%">
+  <img alt="75 PRs merged · 48 open" src="./assets/contributions-light.svg" width="100%">
 </picture>
 
-[142 public PRs](https://github.com/pulls?q=is%3Apr+author%3AElon-Jiang+is%3Apublic+-user%3AElon-Jiang) · **75 merged / 56 open / 11 closed**
+[142 public PRs](https://github.com/pulls?q=is%3Apr+author%3AElon-Jiang+is%3Apublic+-user%3AElon-Jiang) · **75 merged / 48 open / 19 closed**
 
 Counts only public PRs I authored in repositories owned by others. Stars belong to the contributed projects.
 
@@ -59,7 +59,7 @@ Contributions incorporated into the upstream main branch through maintainer sync
 | [agentscope-ai/OpenJudge](https://github.com/agentscope-ai/OpenJudge) | [#239 fix(agent): ignore tool argument key order](https://github.com/agentscope-ai/OpenJudge/pull/239) | Merged |
 | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | [#2312 fix: preserve generation options for tool completions](https://github.com/assafelovic/gpt-researcher/pull/2312) | Merged |
 | [ax-llm/ax](https://github.com/ax-llm/ax) | [#899 fix(funcs): forward embedding callback context consistently](https://github.com/ax-llm/ax/pull/899) | Merged |
-| [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | [#1471 fix(server): commit terminal state after event publication](https://github.com/a2aproject/a2a-python/pull/1471) | Open |
+| [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | [#1471 fix(server): commit terminal state after event publication](https://github.com/a2aproject/a2a-python/pull/1471) | Closed |
 | [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent) | [#1548 fix(rag): tokenize special-token spellings as document text](https://github.com/VoltAgent/voltagent/pull/1548) | Open |
 | [ax-llm/ax](https://github.com/ax-llm/ax) | [#898 fix(eval): keep F1 finite for constructor tokens](https://github.com/ax-llm/ax/pull/898) | Merged |
 | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | [#2311 fix(costs): count literal special-token text](https://github.com/assafelovic/gpt-researcher/pull/2311) | Merged |
@@ -121,8 +121,8 @@ Contributions incorporated into the upstream main branch through maintainer sync
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#6190 fix(ts): ensure fixed-size chunking always advances](https://github.com/MervinPraison/PraisonAI/pull/6190) | Merged |
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#6188 fix(ts): preserve sentence chunk content and source offsets](https://github.com/MervinPraison/PraisonAI/pull/6188) | Merged |
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#6186 fix(ts): preserve session changes during file saves](https://github.com/MervinPraison/PraisonAI/pull/6186) | Merged |
-| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#7000 fix(py): isolate generated output format metadata](https://github.com/genkit-ai/genkit/pull/7000) | Open |
-| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#6999 fix(py): preserve message metadata when injecting output instructions](https://github.com/genkit-ai/genkit/pull/6999) | Open |
+| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#7000 fix(py): isolate generated output format metadata](https://github.com/genkit-ai/genkit/pull/7000) | Closed |
+| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#6999 fix(py): preserve message metadata when injecting output instructions](https://github.com/genkit-ai/genkit/pull/6999) | Closed |
 | [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) | [#578 fix(llm): stop Codex process before closing read pipes](https://github.com/algorithmicsuperintelligence/openevolve/pull/578) | Merged |
 | [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) | [#577 fix(llm): use UTF-8 for model CLI text pipes](https://github.com/algorithmicsuperintelligence/openevolve/pull/577) | Merged |
 | [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) | [#576 fix(llm): reject failed Claude CLI responses before returning stdout](https://github.com/algorithmicsuperintelligence/openevolve/pull/576) | Merged |
@@ -130,15 +130,15 @@ Contributions incorporated into the upstream main branch through maintainer sync
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#6184 fix(ts): settle MCP requests when WebSocket connections close](https://github.com/MervinPraison/PraisonAI/pull/6184) | Merged |
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#6183 fix(ts): evict empty keys from bounded MemoryCache](https://github.com/MervinPraison/PraisonAI/pull/6183) | Merged |
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#6180 fix(ts): honor the configured FileCache TTL](https://github.com/MervinPraison/PraisonAI/pull/6180) | Merged |
-| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#6998 fix(py): handle recursive schemas in array and JSONL formats](https://github.com/genkit-ai/genkit/pull/6998) | Open |
+| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#6998 fix(py): handle recursive schemas in array and JSONL formats](https://github.com/genkit-ai/genkit/pull/6998) | Closed |
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#6178 fix(ts): resolve MCP WebSocket responses with zero request IDs](https://github.com/MervinPraison/PraisonAI/pull/6178) | Merged |
 | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | [#2252 fix(document): detect online document type from URL path](https://github.com/assafelovic/gpt-researcher/pull/2252) | Merged |
-| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#6996 fix(py): ignore SSE heartbeat comments in agent streams](https://github.com/genkit-ai/genkit/pull/6996) | Open |
-| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#6995 fix(py): compare session snapshot creation instants chronologically](https://github.com/genkit-ai/genkit/pull/6995) | Open |
+| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#6996 fix(py): ignore SSE heartbeat comments in agent streams](https://github.com/genkit-ai/genkit/pull/6996) | Closed |
+| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#6995 fix(py): compare session snapshot creation instants chronologically](https://github.com/genkit-ai/genkit/pull/6995) | Closed |
 | [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) | [#253 fix(s4): quote paths when archiving interface variants](https://github.com/simular-ai/Agent-S/pull/253) | Open |
 | [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU) | [#775 fix(embedding): skip empty SDK embedding requests](https://github.com/NevaMind-AI/memU/pull/775) | Merged |
-| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#6992 fix(py): preserve application import errors in run_main](https://github.com/genkit-ai/genkit/pull/6992) | Open |
-| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#6991 fix(py): preserve nullable chunks in waiting stream readers](https://github.com/genkit-ai/genkit/pull/6991) | Open |
+| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#6992 fix(py): preserve application import errors in run_main](https://github.com/genkit-ai/genkit/pull/6992) | Closed |
+| [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | [#6991 fix(py): preserve nullable chunks in waiting stream readers](https://github.com/genkit-ai/genkit/pull/6991) | Closed |
 | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | [#2250 fix(vector-store): skip empty chunk batches](https://github.com/assafelovic/gpt-researcher/pull/2250) | Merged |
 | [2FastLabs/agent-squad](https://github.com/2FastLabs/agent-squad) | [#726 fix(python): preserve memory and SQL message timestamps](https://github.com/2FastLabs/agent-squad/pull/726) | Open |
 | [2FastLabs/agent-squad](https://github.com/2FastLabs/agent-squad) | [#724 fix(storage): persist raw messages before updating summaries](https://github.com/2FastLabs/agent-squad/pull/724) | Open |
