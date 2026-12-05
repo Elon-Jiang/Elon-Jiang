@@ -9,10 +9,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg">
-  <img alt="75 PRs merged · 48 open" src="./assets/contributions-light.svg" width="100%">
+  <img alt="75 PRs merged · 47 open" src="./assets/contributions-light.svg" width="100%">
 </picture>
 
-[142 public PRs](https://github.com/pulls?q=is%3Apr+author%3AElon-Jiang+is%3Apublic+-user%3AElon-Jiang) · **75 merged / 48 open / 19 closed**
+[142 public PRs](https://github.com/pulls?q=is%3Apr+author%3AElon-Jiang+is%3Apublic+-user%3AElon-Jiang) · **75 merged / 47 open / 20 closed**
 
 Counts only public PRs I authored in repositories owned by others. Stars belong to the contributed projects.
 
@@ -157,7 +157,7 @@ Contributions incorporated into the upstream main branch through maintainer sync
 | [browserbase/stagehand](https://github.com/browserbase/stagehand) | [#3360 fix(sdk-ts): observe rejected operations after pre-abort](https://github.com/browserbase/stagehand/pull/3360) | Open |
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#6149 fix(ts): preserve arbitrary session state keys](https://github.com/MervinPraison/PraisonAI/pull/6149) | Merged |
 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [#6147 fix(ts): reject negative memory capacities](https://github.com/MervinPraison/PraisonAI/pull/6147) | Closed |
-| [e2b-dev/E2B](https://github.com/e2b-dev/E2B) | [#2072 fix(python-sdk): notify on_exit after immediate watch stop](https://github.com/e2b-dev/E2B/pull/2072) | Open |
+| [e2b-dev/E2B](https://github.com/e2b-dev/E2B) | [#2072 fix(python-sdk): notify on_exit after immediate watch stop](https://github.com/e2b-dev/E2B/pull/2072) | Closed |
 | [agentscope-ai/OpenJudge](https://github.com/agentscope-ai/OpenJudge) | [#203 fix(analyzer): restore consistency call support](https://github.com/agentscope-ai/OpenJudge/pull/203) | Merged |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) | [#3560 fix(classifiers): match whitespace-padded label names](https://github.com/confident-ai/deepeval/pull/3560) | Open |
 | [browserbase/stagehand](https://github.com/browserbase/stagehand) | [#3355 fix(sdk-ts): reject FIFO uploads without blocking](https://github.com/browserbase/stagehand/pull/3355) | Open |
