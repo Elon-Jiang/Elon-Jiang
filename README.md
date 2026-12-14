@@ -9,10 +9,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg">
-  <img alt="75 PRs merged · 47 open" src="./assets/contributions-light.svg" width="100%">
+  <img alt="75 PRs merged · 45 open" src="./assets/contributions-light.svg" width="100%">
 </picture>
 
-[142 public PRs](https://github.com/pulls?q=is%3Apr+author%3AElon-Jiang+is%3Apublic+-user%3AElon-Jiang) · **75 merged / 47 open / 20 closed**
+[142 public PRs](https://github.com/pulls?q=is%3Apr+author%3AElon-Jiang+is%3Apublic+-user%3AElon-Jiang) · **75 merged / 45 open / 22 closed**
 
 Counts only public PRs I authored in repositories owned by others. Stars belong to the contributed projects.
 
@@ -73,7 +73,7 @@ Contributions incorporated into the upstream main branch through maintainer sync
 | [langchain-ai/langgraphjs](https://github.com/langchain-ai/langgraphjs) | [#3368 fix(langgraph-checkpoint-postgres): honor empty membership filters](https://github.com/langchain-ai/langgraphjs/pull/3368) | Open |
 | [567-labs/instructor](https://github.com/567-labs/instructor) | [#3037 fix(partial): preserve typed tuples in streamed snapshots](https://github.com/567-labs/instructor/pull/3037) | Closed |
 | [e2b-dev/E2B](https://github.com/e2b-dev/E2B) | [#2135 fix(template): preserve millisecond readiness waits](https://github.com/e2b-dev/E2B/pull/2135) | Open |
-| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | [#13690 fix(tools): keep dataclass default factories lazy](https://github.com/deepset-ai/haystack/pull/13690) | Open |
+| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | [#13690 fix(tools): keep dataclass default factories lazy](https://github.com/deepset-ai/haystack/pull/13690) | Closed |
 | [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | [#755 fix(scanners): handle async local tool execution errors](https://github.com/Tencent/AI-Infra-Guard/pull/755) | Merged |
 | [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | [#754 fix(agent-scan): decode batch arrays from XML parameters](https://github.com/Tencent/AI-Infra-Guard/pull/754) | Merged |
 | [agentscope-ai/OpenJudge](https://github.com/agentscope-ai/OpenJudge) | [#234 fix(grader): await results from callable evaluators](https://github.com/agentscope-ai/OpenJudge/pull/234) | Merged |
@@ -169,7 +169,7 @@ Contributions incorporated into the upstream main branch through maintainer sync
 | [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) | [#8111 fix(core): replace all case variants when overlaying headers](https://github.com/CopilotKit/CopilotKit/pull/8111) | Open |
 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | [#2625 fix(dashboard): display custom ACP runner names and commands](https://github.com/TencentCloud/Octop/pull/2625) | Open |
 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | [#2624 fix(dashboard): keep HTML preview anchors inside the document](https://github.com/TencentCloud/Octop/pull/2624) | Open |
-| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | [#11833 Allow `Coder` and `Researcher` to load from agent specs](https://github.com/pydantic/pydantic-ai/pull/11833) | Draft |
+| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | [#11833 Allow `Coder` and `Researcher` to load from agent specs](https://github.com/pydantic/pydantic-ai/pull/11833) | Closed |
 
 </details>
 
