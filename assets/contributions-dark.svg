@@ -6,17 +6,17 @@
 <text x="48" y="179" font-size="13" fill="#89929e" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Helvetica Neue&#x27;,Arial,sans-serif">142 public PRs · 45 open · 50 repositories · external repositories only</text>
 <text x="48" y="219" font-size="11" fill="#89929e" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Helvetica Neue&#x27;,Arial,sans-serif">Merged PRs, last 30 days</text>
 <path d="M48 285H952" stroke="#252c36" fill="none"/>
-<circle cx="84.76" cy="274" r="3.6" fill="#ba93ed"><title>2026-11-23: 4 PRs</title></circle>
-<circle cx="84.76" cy="264" r="3.6" fill="#ba93ed"><title>2026-11-23: 4 PRs</title></circle>
-<circle cx="84.76" cy="254" r="3.6" fill="#ba93ed"><title>2026-11-23: 4 PRs</title></circle>
-<circle cx="84.76" cy="244" r="3.6" fill="#ba93ed"><title>2026-11-23: 4 PRs</title></circle>
-<circle cx="115.52" cy="274" r="3.6" fill="#ba93ed"><title>2026-11-24: 2 PRs</title></circle>
-<circle cx="115.52" cy="264" r="3.6" fill="#ba93ed"><title>2026-11-24: 2 PRs</title></circle>
-<circle cx="146.28" cy="274" r="3.6" fill="#ba93ed"><title>2026-11-25: 1 PR</title></circle>
-<circle cx="238.55" cy="274" r="3.6" fill="#ba93ed"><title>2026-11-28: 2 PRs</title></circle>
-<circle cx="238.55" cy="264" r="3.6" fill="#ba93ed"><title>2026-11-28: 2 PRs</title></circle>
-<text x="48" y="309" font-size="10" fill="#89929e" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace">11-22</text>
-<text x="952" y="309" font-size="10" fill="#89929e" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" text-anchor="end">12-21</text>
+<circle cx="54.00" cy="274" r="3.6" fill="#ba93ed"><title>2026-11-23: 4 PRs</title></circle>
+<circle cx="54.00" cy="264" r="3.6" fill="#ba93ed"><title>2026-11-23: 4 PRs</title></circle>
+<circle cx="54.00" cy="254" r="3.6" fill="#ba93ed"><title>2026-11-23: 4 PRs</title></circle>
+<circle cx="54.00" cy="244" r="3.6" fill="#ba93ed"><title>2026-11-23: 4 PRs</title></circle>
+<circle cx="84.76" cy="274" r="3.6" fill="#ba93ed"><title>2026-11-24: 2 PRs</title></circle>
+<circle cx="84.76" cy="264" r="3.6" fill="#ba93ed"><title>2026-11-24: 2 PRs</title></circle>
+<circle cx="115.52" cy="274" r="3.6" fill="#ba93ed"><title>2026-11-25: 1 PR</title></circle>
+<circle cx="207.79" cy="274" r="3.6" fill="#ba93ed"><title>2026-11-28: 2 PRs</title></circle>
+<circle cx="207.79" cy="264" r="3.6" fill="#ba93ed"><title>2026-11-28: 2 PRs</title></circle>
+<text x="48" y="309" font-size="10" fill="#89929e" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace">11-23</text>
+<text x="952" y="309" font-size="10" fill="#89929e" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" text-anchor="end">12-22</text>
 <path d="M48 332H952" stroke="#252c36" fill="none"/>
 <text x="48" y="364" font-size="11" fill="#89929e" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Helvetica Neue&#x27;,Arial,sans-serif" letter-spacing="1">REPOSITORY</text>
 <text x="779" y="364" font-size="11" fill="#89929e" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Helvetica Neue&#x27;,Arial,sans-serif" text-anchor="end" letter-spacing="1">PRS</text>
@@ -25,13 +25,13 @@
 <text x="62" y="404" text-anchor="middle" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="10" font-weight="700" fill="#8d66bd">HE</text>
 <text x="96" y="405" font-size="16" fill="#e6edf3" font-weight="600" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace">NousResearch/hermes-agent</text>
 <text x="779" y="405" font-size="12" fill="#b1bac4" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Helvetica Neue&#x27;,Arial,sans-serif" text-anchor="end">1 merged · 0 open</text>
-<text x="952" y="405" font-size="13" fill="#b1bac4" font-weight="500" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" text-anchor="end">☆ 275.0k</text>
+<text x="952" y="405" font-size="13" fill="#b1bac4" font-weight="500" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" text-anchor="end">☆ 275.3k</text>
 <path d="M48 433H952" stroke="#252c36" fill="none"/>
 <rect x="48" y="450" width="28" height="28" rx="7" fill="#4386b7" fill-opacity="0.12"/>
 <text x="62" y="469" text-anchor="middle" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="10" font-weight="700" fill="#4386b7">LR</text>
 <text x="96" y="470" font-size="16" fill="#e6edf3" font-weight="600" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace">HKUDS/LightRAG</text>
 <text x="779" y="470" font-size="12" fill="#b1bac4" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Helvetica Neue&#x27;,Arial,sans-serif" text-anchor="end">1 merged · 0 open</text>
-<text x="952" y="470" font-size="13" fill="#b1bac4" font-weight="500" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" text-anchor="end">☆ 41.2k</text>
+<text x="952" y="470" font-size="13" fill="#b1bac4" font-weight="500" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" text-anchor="end">☆ 41.3k</text>
 <path d="M48 498H952" stroke="#252c36" fill="none"/>
 <rect x="48" y="515" width="28" height="28" rx="7" fill="#d17870" fill-opacity="0.12"/>
 <text x="62" y="534" text-anchor="middle" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="10" font-weight="700" fill="#d17870">GP</text>
@@ -43,7 +43,7 @@
 <text x="62" y="599" text-anchor="middle" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="10" font-weight="700" fill="#5b9c83">RA</text>
 <text x="96" y="600" font-size="16" fill="#e6edf3" font-weight="600" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace">HKUDS/RAG-Anything</text>
 <text x="779" y="600" font-size="12" fill="#b1bac4" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Helvetica Neue&#x27;,Arial,sans-serif" text-anchor="end">2 merged · 0 open</text>
-<text x="952" y="600" font-size="13" fill="#b1bac4" font-weight="500" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" text-anchor="end">☆ 25.7k</text>
+<text x="952" y="600" font-size="13" fill="#b1bac4" font-weight="500" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" text-anchor="end">☆ 25.8k</text>
 <path d="M48 628H952" stroke="#252c36" fill="none"/>
 <rect x="48" y="645" width="28" height="28" rx="7" fill="#a58a47" fill-opacity="0.12"/>
 <text x="62" y="664" text-anchor="middle" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="10" font-weight="700" fill="#a58a47">DC</text>
@@ -72,4 +72,4 @@
 <text x="96" y="911" font-size="12" fill="#89929e" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Helvetica Neue&#x27;,Arial,sans-serif">+ 42 more repositories · full PR list below</text>
 <path d="M48 945H952" stroke="#252c36" fill="none"/>
 <text x="48" y="973" font-size="11" fill="#89929e" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Helvetica Neue&#x27;,Arial,sans-serif">Source: GitHub REST API · refreshed daily</text>
-<text x="952" y="973" font-size="10" fill="#89929e" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" text-anchor="end">Updated 2026-12-21 17:00 (UTC+8)</text></svg>
+<text x="952" y="973" font-size="10" fill="#89929e" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;,Consolas,&#x27;Liberation Mono&#x27;,monospace" text-anchor="end">Updated 2026-12-22 16:59 (UTC+8)</text></svg>
